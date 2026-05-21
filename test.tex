@@ -1,0 +1,136 @@
+\documentclass[11pt]{article}
+
+% --------- BASIC PACKAGES ----------
+\usepackage[left=0.7in,top=0.7in,right=0.7in,bottom=0.7in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{array}
+\usepackage{setspace}
+
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+
+\setstretch{1.0}
+\pagenumbering{gobble}
+
+\titleformat{\section}{\Large\scshape}{}{4em}{}[\vspace{-0.7em}\rule{\linewidth}{0.4pt}\vspace{-0.4em}]
+\titlespacing*{\section}{0pt}{1em}{0.4em}
+
+\newenvironment{cvrole}[5]{%
+  \par\noindent\textbf{\large #1} | \textit{\small #2, #3}\hfill \textit{\small #4 -- #5}\par
+  \begin{itemize}[leftmargin=2em, itemsep=-0.3em, topsep=-0.5em]%
+}{%
+  \end{itemize}\vspace{0.05em}%
+}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{center}
+    {\LARGE \scshape \textbf{Nishal Stanislaus Silva}}{\large \textit{, PhD}}
+    \\[1pt]
+    {\small Applied Researcher | Computer Vision · Applied ML · Entity Resolution}
+    \\[1pt]
+    {\footnotesize\textit{Canadian Permanent Resident · Eligible to work in Canada without sponsorship}}
+    \\[1pt]
+    {\small
+    \href{mailto:nishal.silva@hotmail.com}{nishal.silva@hotmail.com}
+    \,\,|\,\, +1 817 747 8598
+    \,\,|\,\, Toronto, ON M6P 1Z2
+    \,\,|\,\, \href{https://nishal.xyz}{nishal.xyz}
+    \,\,|\,\, \href{https://www.linkedin.com/in/nishal-silva}{linkedin.com/in/nishal-silva}}
+\end{center}
+
+
+\section*{Professional Summary}
+
+Applied ML researcher with a PhD and 10+ years delivering end-to-end machine learning systems across computer vision, classification, and anomaly detection. At MAS Holdings, built and deployed automated image quality scoring and defect detection systems at industrial scale --- inspection time reduced 99.5\%, throughput improved 300\%. PhD and postdoctoral research centred on classification and pattern recognition across structured, hierarchical datasets (7,000+ recordings, 70 musicians; 4 open Zenodo benchmark releases). Brings production deployment discipline, benchmark-driven experimental methodology, and cross-domain ML intuition (applied SSIM from CV to pattern retrieval; 95\% accuracy, no training data) to applied research on image quality, entity resolution, and taxonomy improvement.
+
+
+\section*{Core Competencies}
+
+\textbf{Computer Vision \& Image ML:} Image quality scoring, defect detection, template and feature matching, OpenCV, classification at scale, real-time visual inspection \\
+\textbf{Applied ML \& NLP:} End-to-end ML pipeline ownership, deep learning (RNN, Transformer), HuggingFace Transformers, NLP, classification, clustering, entity and taxonomy modelling \\
+\textbf{Production \& Data Engineering:} Real-time inference, embedded deployment, ETL pipelines for large-scale structured datasets, AWS, SQL, Python, C++ \\
+\textbf{Research \& Experimentation:} Benchmark suite design, ablation studies, reproducible pipelines, 10 peer-reviewed publications, 4 open benchmark datasets
+
+
+\section*{Technical Stack}
+
+\textbf{Languages:} Python, C++, C, MATLAB, JavaScript, Linux Shell \\
+\textbf{ML / AI:} PyTorch, JAX, TensorFlow, scikit-learn, HuggingFace Transformers, ONNX, AWS SageMaker \\
+\textbf{Vision \& Signal:} OpenCV, DSP, Librosa, SciPy, STFT, MFCC \\
+\textbf{Data \& Cloud:} AWS (EC2, S3, ECS, MWAA), Snowflake, SQL, NumPy, Pandas, Apache Airflow \\
+\textbf{Dev \& MLOps:} Docker, Kubernetes, MLFlow, Git, Pytest, CI/CD, REST APIs
+
+
+\section*{Portfolio \footnotesize {\normalfont{(full portfolio: \href{https://nishal.xyz/research}{\textit{nishal.xyz/research}})}}}
+\begin{itemize}[leftmargin=1.2em, itemsep=-0.25em]
+    \item IoMusT Performance Ecosystem: \href{https://youtu.be/jfm5L3DYIcc}{\textit{https://youtu.be/jfm5L3DYIcc}}
+    \item Multisensory concert via smart musical instruments: \href{https://youtu.be/axEHkdnxFB8}{\textit{https://youtu.be/axEHkdnxFB8}}
+    \item Hot Licks --- real-time MIDI pattern detection: \href{https://youtu.be/gkOqfOT8zXM}{\textit{https://youtu.be/gkOqfOT8zXM}}
+\end{itemize}
+
+
+\section*{Education}
+
+\textbf{Ph.D - Information Engineering and Computer Science} \textit{\small{ - University of Trento, Italy}} \hfill \textit{Jan 2025}\\[2pt]
+\noindent\textbf{M.Sc - Telecommunication and Electronic Engineering} \textit{\small{ - Sheffield Hallam University, UK}} \hfill \textit{Aug 2018}\\[2pt]
+\noindent\textbf{B.Eng (Hons) - Electronic Engineering} \textit{\small{ - Sheffield Hallam University, UK}} \hfill \textit{Mar 2014}
+
+
+\section*{Professional Experience}
+
+\begin{cvrole}{Postdoctoral Researcher}{University of Trento}{Trento, Italy}{Jan 2025}{Dec 2025}
+    \item Designed ML classifiers over hierarchical labelled datasets (monophonic, polyphonic, drum taxonomies); achieved F1=0.76 at 14ms on Raspberry Pi 4 --- 74$\times$ faster than DTW baseline
+    \item Owned full pipeline: data acquisition $\rightarrow$ feature engineering $\rightarrow$ training/evaluation $\rightarrow$ edge deployment $\rightarrow$ monitoring
+    \item Applied SSIM (computer vision metric) to symbolic pattern retrieval --- training-free classification at 95\% accuracy; published DAFx 2022
+    \item Curated and released DoMP, DoPP, DoDP, DoDP2 datasets (7,000+ recordings, 70 musicians) on Zenodo for hierarchical classification benchmarking
+    \item Published 3 peer-reviewed papers (IEEE I3DA 2025); coordinated across academic and industry partners
+\end{cvrole}
+
+\begin{cvrole}{Research Engineer}{MAS Holdings (Pvt) Ltd}{Colombo, Sri Lanka}{Jan 2015}{Jul 2020}
+    \item Built automated image quality scoring for care label inspection: template + feature matching (OpenCV); inspection time $-$99.5\%; throughput $+$300\% at industrial scale
+    \item Built fabric defect detection system: real-time microscopic camera array; weave defect classification at the loom; operator headcount $-$50\%
+    \item Developed ML-driven decision engines and ETL pipelines for millions of IoT events/day across distributed manufacturing sites
+    \item Developed C++ and Python real-time inference engines on embedded and IoT hardware under hard latency and reliability constraints
+    \item Mentored engineers; established CI/CD and code-review practices to scale ML adoption
+\end{cvrole}
+
+\begin{cvrole}{Visiting Researcher}{McGill University}{Montreal, Canada}{May 2024}{Aug 2024}
+    \item Prototyped real-time ML system for gesture detection and classification on multimodal sensor and time-series data
+    \item Built synthetic data generation using diffusion-based and VAE-based methods for limited labeled-data regimes
+\end{cvrole}
+
+\begin{cvrole}{Technical Consultant}{Forestpin (Pvt) Ltd}{Colombo, Sri Lanka}{Aug 2020}{Feb 2021}
+    \item Designed and deployed ML and statistical modeling pipelines for anomaly detection, compliance monitoring, and risk scoring on large structured enterprise datasets
+    \item Built Python-based production scoring services for anomaly flagging and triage
+\end{cvrole}
+
+
+\section*{Selected Publications \footnotesize {\normalfont{(full list: \href{https://nishal.xyz/publications}{\textit{nishal.xyz/publications}})}}}
+\begin{itemize}[leftmargin=1.2em, itemsep=-0.25em]
+    \item Silva, N. and Turchet, L. \textit{Real-Time Audio Pattern Detection for Smart Musical Instruments}. JAES, Mar. 2026. \textit{(F1=0.76, 14ms on RPi4; 74$\times$ faster than DTW)}
+    \item Silva, N., Boem, A. and Turchet, L. \textit{Interactive IoMusT-Based Concerts: Real-Time Pattern Recognition and Audience Experience}. IEEE I3DA, Sep. 2025.
+    \item Silva, N. and Turchet, L. \textit{A Structural Similarity Index Based Method to Detect Symbolic Monophonic Patterns in Real-Time}. DAFx, Sep. 2022. \textit{(95\% accuracy; training-free; SSIM repurposed from CV)}
+    \item Silva, N. and Turchet, L. \textit{Real-Time Pattern Recognition of Symbolic Monophonic Music}. Audio Mostly, Sep. 2024.
+\end{itemize}
+
+
+\section*{Scientific Committee and Peer Review}
+\begin{itemize}[leftmargin=1.2em, itemsep=-0.25em]
+    \item \textbf{Reviewer:} IEEE Access, Journal of the National Science Foundation of Sri Lanka.
+    \item \textbf{Program Committee:} IEEE Internet of Sounds Symposium, IEEE I3DA.
+\end{itemize}
+
+
+\section*{Independent Research, Highlights, \& Recognition}
+\begin{itemize}[leftmargin=1.2em, itemsep=-0.25em]
+    \item \textbf{MIDI Innovation Awards Finalist:} Sep. 2023 --- real-time symbolic pattern detection for smart musical instruments.
+    \item \textbf{GMOA Recognition:} Government Medical Officers' Association of Sri Lanka; COVID-19 remote patient monitoring deployed in hospital wards during the pandemic.
+    \item Actively researching foundation model-based music transcription and symbolic music generation.
+\end{itemize}
+
+
+\end{document}

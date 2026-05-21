@@ -1,0 +1,86 @@
+{
+  "name": "livelatex",
+  "displayName": "LiveLaTeX",
+  "publisher": "ns2max",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ns2max/livelatex"
+  },
+  "icon": "lt.png",
+  "license": "MIT",
+  "description": "Real-time LaTeX compiler and preview powered by Tectonic",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onLanguage:latex",
+    "onCommand:liveLaTeX.openPreview"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "liveLaTeX.openPreview",
+        "title": "PREVIEW"
+      },
+      {
+        "command": "liveLaTeX.compile",
+        "title": "LiveLaTeX: Compile"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "liveLaTeX.openPreview",
+          "when": "resourceLangId == latex",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "LiveLaTeX",
+      "properties": {
+        "liveLaTeX.tectonicPath": {
+          "type": "string",
+          "default": "tectonic",
+          "description": "Path to tectonic binary"
+        },
+        "liveLaTeX.compileOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Compile on save"
+        },
+        "liveLaTeX.compileOnType": {
+          "type": "boolean",
+          "default": false,
+          "description": "Compile on type (debounced 1.5s)"
+        },
+        "liveLaTeX.debounceMs": {
+          "type": "number",
+          "default": 1500,
+          "description": "Debounce delay in ms for compile-on-type"
+        }
+      }
+    },
+    "languages": [
+      {
+        "id": "latex",
+        "aliases": ["LaTeX", "latex"],
+        "extensions": [".tex", ".ltx", ".sty", ".cls"]
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  }
+}

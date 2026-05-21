@@ -1,0 +1,15 @@
+.vscode/**
+.vscode-test/**
+src/**
+.gitignore
+tsconfig.json
+node_modules/**
+out/compiler.js.map
+out/extension.js.map
+out/preview.js.map
+*.tex
+*.pdf
+*.vsix
+*.ico
+img/**
+*.env
